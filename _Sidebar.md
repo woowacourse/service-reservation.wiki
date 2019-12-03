@@ -13,6 +13,7 @@
 
 - Requirements
   - [기능 목록](https://github.com/woowahan-hee-three/woowa-reservation/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
+  - [일정 관리](https://github.com/woowahan-hee-three/woowa-reservation/wiki/%EC%9D%BC%EC%A0%95-%EA%B4%80%EB%A6%AC)
   - [사용 시나리오](https://github.com/woowahan-hee-three/woowa-reservation/wiki/%EC%82%AC%EC%9A%A9-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 
 - Guitar
