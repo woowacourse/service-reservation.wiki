@@ -9,6 +9,7 @@
   - [사용 시나리오](https://github.com/woowahan-hee-three/woowa-reservation/wiki/%EC%82%AC%EC%9A%A9-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 
 ### Daily Meeting
+  - [2019 12 05](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-05)
   - [2019 12 04](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-04)
   - [2019 12 03](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-03)
   - [2019 12 02](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-02)
