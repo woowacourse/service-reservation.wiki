@@ -12,7 +12,7 @@
   - [조회 모달](https://github.com/woowahan-hee-three/woowa-reservation/wiki/%EC%A1%B0%ED%9A%8C-%EB%AA%A8%EB%8B%AC)
 
 ### Retrospect
-  - 
+  - [2019 12 07 TODO / 회고](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-06-TODO---회고)
 
 ### Daily Meeting
   - [2019 12 05](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-05)
