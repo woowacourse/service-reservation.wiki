@@ -10,6 +10,7 @@
 
 ### Shared Documents
   - [조회 모달](https://github.com/woowahan-hee-three/woowa-reservation/wiki/%EC%A1%B0%ED%9A%8C-%EB%AA%A8%EB%8B%AC)
+  - [모달 Block id 종류](https://github.com/woowahan-hee-three/woowa-reservation/wiki/%EB%AA%A8%EB%8B%AC-Block-id-%EC%A2%85%EB%A5%98) 
 
 ### Retrospect
   - [2019 12 06 TODO / 회고](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-06-TODO---회고)
