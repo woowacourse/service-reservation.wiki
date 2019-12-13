@@ -13,12 +13,12 @@
 그럼 이제 `git repository`에 `heroku remote`를 추가해보자.
 
 - [cli 다운로드](https://github.com/woowahan-hee-three/woowa-reservation/wiki/heroku-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0#1-heroku-cli-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C)
-- [cli 로그인](https://github.com/woowahan-hee-three/woowa-reservation/wiki/heroku-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0#1-heroku-cli-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C)
-- [app 만들기](https://github.com/woowahan-hee-three/woowa-reservation/wiki/heroku-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0#1-heroku-cli-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C)
-- [배포하기](https://github.com/woowahan-hee-three/woowa-reservation/wiki/heroku-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0#1-heroku-cli-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C)
-- [로그 확인하기](https://github.com/woowahan-hee-three/woowa-reservation/wiki/heroku-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0#1-heroku-cli-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C)
-- [config Vars 설정하기](https://github.com/woowahan-hee-three/woowa-reservation/wiki/heroku-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0#1-heroku-cli-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C)
-- [cli 연결 앱 변경하기](https://github.com/woowahan-hee-three/woowa-reservation/wiki/heroku-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0#1-heroku-cli-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C)
+- [cli 로그인](https://github.com/woowahan-hee-three/woowa-reservation/wiki/heroku-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0#2-heroku-cli%EB%A1%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8%ED%95%98%EA%B8%B0)
+- [app 만들기](https://github.com/woowahan-hee-three/woowa-reservation/wiki/heroku-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0#3-heroku-app-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+- [배포하기](https://github.com/woowahan-hee-three/woowa-reservation/wiki/heroku-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0#4-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)
+- [로그 확인하기](https://github.com/woowahan-hee-three/woowa-reservation/wiki/heroku-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0#5-%EB%A1%9C%EA%B7%B8-%ED%99%95%EC%9D%B8%ED%95%98%EA%B8%B0)
+- [config Vars 설정하기](https://github.com/woowahan-hee-three/woowa-reservation/wiki/heroku-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0#6-%ED%99%98%EA%B2%BD-%EB%B3%80%EC%88%98environment-variable-%EC%84%A4%EC%A0%95-%EB%B0%8F-%ED%99%95%EC%9D%B8%ED%95%98%EA%B8%B0)
+- [cli 연결 앱 변경하기](https://github.com/woowahan-hee-three/woowa-reservation/wiki/heroku-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0#7-heroku-cli%EC%9D%98-%EC%97%B0%EA%B2%B0-app-%EB%B3%80%EA%B2%BD%ED%95%98%EA%B8%B0)
 
 ## 1. heroku cli 다운로드
 
