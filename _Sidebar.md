@@ -10,7 +10,10 @@
 
 ### Shared Documents
   - [조회 모달](https://github.com/woowahan-hee-three/woowa-reservation/wiki/%EC%A1%B0%ED%9A%8C-%EB%AA%A8%EB%8B%AC)
-  - [모달 Block id 종류](https://github.com/woowahan-hee-three/woowa-reservation/wiki/%EB%AA%A8%EB%8B%AC-Block-id-%EC%A2%85%EB%A5%98) 
+  - [모달 Block id 종류](https://github.com/woowahan-hee-three/woowa-reservation/wiki/%EB%AA%A8%EB%8B%AC-Block-id-%EC%A2%85%EB%A5%98)
+
+### Develop Environment Setting
+  - [인텔리j 환경 변수 설정하기](https://github.com/woowahan-hee-three/woowa-reservation/wiki/%EC%9D%B8%ED%85%94%EB%A6%ACj-%ED%99%98%EA%B2%BD-%EB%B3%80%EC%88%98-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
 
 ### Retrospect
   - [2019 12 06 TODO / 회고](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-06-TODO---회고)
