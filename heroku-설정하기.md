@@ -15,7 +15,7 @@
 
 
 
-### 1. heroku cli 다운로드
+## 1. heroku cli 다운로드
 
 `heroku`에서 앱을 배포하는 방법은 두 가지가 있는데 하나는 `Github`를 직접 연동하는 것이고, 다른 하나는 `heroku cli`를 사용하는 것이다.
 
@@ -38,7 +38,7 @@ $ sudo snap install --classic heroku
 
 
 
-### 2. heroku cli로 로그인하기
+## 2. heroku cli로 로그인하기
 
 본인 계정의  `app`에 접근하기 위해선 `heroku cli`에 로그인을 해야한다. 처음 한 번만 로그인을 해놓으면 되며 로그인 방식은 [여기서](https://devcenter.heroku.com/articles/heroku-cli#getting-started) 확인할 수 있다.
 
@@ -76,7 +76,7 @@ Logged in as me@heroku.com
 
 
 
-### 3. heroku App 만들기
+## 3. heroku App 만들기
 
 이제 [`heroku App`을 만들 수 있다.](https://devcenter.heroku.com/articles/git#creating-a-heroku-remote) `git 프로젝트` 안으로 들어가서 다음의 명령어들로  `App`을 만들 수 있는데 만들 수 있는 방법은 두 가지다.
 
@@ -110,7 +110,7 @@ Logged in as me@heroku.com
 
 
 
-### 4. 배포하기
+## 4. 배포하기
 
 이제 추가한 `heroku remote`의 `master` 브랜치에 `push`를 하면 [배포가 진행](https://devcenter.heroku.com/articles/git#deploying-code)된다.
 
@@ -134,7 +134,7 @@ $ git push heroku 배포할브랜치:master
 
 
 
-### 5. 로그 확인하기
+## 5. 로그 확인하기
 
 무료버전에서는 따로 쌓인 로그를 확인할 수 없다. 따라서 `heroku cli`에서 실시간 로그를 확인할 수 밖에 없다. *(로그도 파일 저장이 아닌 `print`로 해야한다.)* 로그 확인 명령어는 다음과 같다.
 
@@ -151,7 +151,7 @@ $ heroku logs --tail
 
 
 
-### 6. 환경 변수(Environment Variable) 설정 및 확인하기
+## 6. 환경 변수(Environment Variable) 설정 및 확인하기
 
 `heroku`에서 `Config Vars(환경 변수)`를 [설정](https://devcenter.heroku.com/articles/config-vars)할 수 있다. `heroku` 홈페이지의 `App` 페이지에서 `Setting 탭`에서 설정할 수 있다.
 
@@ -189,7 +189,7 @@ $ heroku config:unset [키]
 
 
 
-### 7. heroku cli의 연결 App 변경하기
+## 7. heroku cli의 연결 App 변경하기
 
 `heroku`는 하나의 계정으로 여러개의 `App`을 만들 수 있다. 따라서 `heroku cli`로 주로 연결된 `App`을 변경할 수 있다.
 
