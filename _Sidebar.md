@@ -23,6 +23,7 @@
 
 ### Daily Meeting
   - [2019 12 16](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-16)
+  - [2019 12 13](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-13)
   - [2019 12 12](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-12)
   - [2019 12 11](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-11)
   - [2019 12 10](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-10)
