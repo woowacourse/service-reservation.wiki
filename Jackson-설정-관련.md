@@ -1,0 +1,14 @@
+## Spring 내장 JSON 파서인 Jackson 설정과 관련하여
+
+@Bean
+public ObjectMapper objectMapper(Jackson2ObjectMapperBuilder builder) {
+  ObjectMapper objectMapper = builder.createXmlMapper(false).build();
+  objectMapper.setPropertyNamingStrategy(PropertyNamingStrategy.CAMEL_CASE_TO_LOWER_CASE_WITH_UNDERSCORES);
+  objectMapper.configure(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES, false);
+  return objectMapper;
+}
+
+
+- @Configuration 어노테이션이 붙은 클래스 혹은 @SpringApplication 안에서 Jackson2ObjectMapperBuilder -> ObjectMapper 타입으로 주입할 수 있다.
+
+- 
