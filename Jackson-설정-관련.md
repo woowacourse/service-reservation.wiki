@@ -1,11 +1,11 @@
 ## Spring 내장 JSON 파서인 Jackson 설정과 관련하여
 
-@Bean
+@Bean<br>
 public ObjectMapper objectMapper(Jackson2ObjectMapperBuilder builder) {
-  ObjectMapper objectMapper = builder.createXmlMapper(false).build();
-  objectMapper.setPropertyNamingStrategy(PropertyNamingStrategy.CAMEL_CASE_TO_LOWER_CASE_WITH_UNDERSCORES);
-  objectMapper.configure(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES, false);
-  return objectMapper;
+&nbsp;&nbsp;ObjectMapper objectMapper = builder.createXmlMapper(false).build();
+&nbsp;&nbsp;objectMapper.setPropertyNamingStrategy(PropertyNamingStrategy.CAMEL_CASE_TO_LOWER_CASE_WITH_UNDERSCORES);
+&nbsp;&nbsp;objectMapper.configure(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES, false);
+&nbsp;&nbsp;return objectMapper;
 }
 
 
