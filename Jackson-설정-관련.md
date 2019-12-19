@@ -5,7 +5,7 @@ public ObjectMapper objectMapper(Jackson2ObjectMapperBuilder builder) {<br>
 &nbsp;&nbsp;ObjectMapper objectMapper = builder.createXmlMapper(false).build();
 &nbsp;&nbsp;objectMapper.setPropertyNamingStrategy(PropertyNamingStrategy.CAMEL_CASE_TO_LOWER_CASE_WITH_UNDERSCORES);
 &nbsp;&nbsp;objectMapper.configure(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES, false);
-&nbsp;&nbsp;return objectMapper;
+&nbsp;&nbsp;return objectMapper;<br>
 }
 
 
