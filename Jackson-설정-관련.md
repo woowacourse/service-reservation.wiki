@@ -13,4 +13,6 @@ public ObjectMapper objectMapper(Jackson2ObjectMapperBuilder builder) {<br>
 
 - @Configuration 어노테이션이 붙은 클래스 혹은 @SpringApplication 안에서 Jackson2ObjectMapperBuilder -> ObjectMapper 타입으로 주입할 수 있다.
 
-- 
+- createXmlMapper: true면 XML, false면 JSON 파서 생성
+
+- PropertyNamingStrategy.CAMEL_CASE_TO_LOWER_CASE_WITH_UNDERSCORES: deprecated 되었으나 Spring에 내장된 Jackson의 버전에 따라 신규약인 PropertyNamingStrategy.SNAKE_CASE는 동작하지 않을 수 있음.
