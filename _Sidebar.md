@@ -23,8 +23,9 @@
   - [heroku 서버 환경 변수 설정하기](https://github.com/woowahan-hee-three/woowa-reservation/wiki/heroku-%ED%99%98%EA%B2%BD-%EB%B3%80%EC%88%98-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
 
 ### 🌌 Retrospect
-  - [2019 12 06 TODO / 회고](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-06-TODO---회고)
   - [2019 12 20 TODO / 회고](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-20-%ED%9A%8C%EA%B3%A0)
+  - [2019 12 06 TODO / 회고](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-06-TODO---회고)
+  
 ### 🏪 Daily Meeting
   - [2019 12 19](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-19)
   - [2019 12 18](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-18)
