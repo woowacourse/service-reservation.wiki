@@ -27,6 +27,7 @@
   - [2019 12 06 TODO / 회고](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-06-TODO---회고)
   
 ### 🏪 Daily Meeting
+  - [2019 12 23](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-23)
   - [2019 12 19](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-19)
   - [2019 12 18](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-18)
   - [2019 12 17](https://github.com/woowahan-hee-three/woowa-reservation/wiki/2019-12-17)
