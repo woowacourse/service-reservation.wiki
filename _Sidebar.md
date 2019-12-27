@@ -19,6 +19,7 @@
   - [환경 변수 목록](https://github.com/woowahan-hee-three/woowa-reservation/wiki/%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EB%AA%A9%EB%A1%9D)
   - [구글 캘린더 API 사용하기](https://github.com/woowahan-hee-three/woowa-reservation/wiki/%EA%B5%AC%EA%B8%80-%EC%BA%98%EB%A6%B0%EB%8D%94-API-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0) 
   - [Slack Bot 설정하기](https://github.com/woowahan-hee-three/woowa-reservation/wiki/Slack-Bot-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+  - [Ubuntu 환경 변수 설정하기](https://github.com/woowahan-hee-three/woowa-reservation/wiki/Ubuntu-%ED%99%98%EA%B2%BD-%EB%B3%80%EC%88%98-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
   - [인텔리j 환경 변수 설정하기](https://github.com/woowahan-hee-three/woowa-reservation/wiki/%EC%9D%B8%ED%85%94%EB%A6%ACj-%ED%99%98%EA%B2%BD-%EB%B3%80%EC%88%98-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
   - [heroku 서버 환경 변수 설정하기](https://github.com/woowahan-hee-three/woowa-reservation/wiki/heroku-%ED%99%98%EA%B2%BD-%EB%B3%80%EC%88%98-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
 
